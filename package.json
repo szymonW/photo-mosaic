@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "test:e2e": "cd e2e && npx playwright test"
+  }
+}

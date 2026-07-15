@@ -28,7 +28,5 @@ Then visit `http://localhost:8080` in your browser.
 ## Start Tests
 
 ```bash
-npx serve .
-cd e2e
-npx playwrigh test
+npm run test:e2e
 ```
