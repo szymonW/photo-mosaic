@@ -25,7 +25,7 @@ Then visit `http://localhost:8080` in your browser.
 3. Click **Regenerate** to update the mosaic (or use live updates once wired).
 4. Click **Download PNG** to save the result.
 
-## Start Tests
+## Start E2E Tests
 
 ```bash
 npm run test:e2e
