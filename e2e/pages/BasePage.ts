@@ -1,7 +1,7 @@
 import {Page} from "@playwright/test";
 
-class BasePage {
-    protected page: Page;
+export class BasePage {
+    protected readonly page: Page;
 
     constructor(page: Page) {
         this.page = page;
