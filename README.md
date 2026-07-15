@@ -13,14 +13,7 @@ Open `index.html` in your browser. File upload and canvas rendering work with th
 From this folder, run one of:
 
 ```bash
-# Python 3
-python -m http.server 8080
-
-# Node (npx, no install)
 npx serve .
-
-# PHP
-php -S localhost:8080
 ```
 
 Then visit `http://localhost:8080` in your browser.
@@ -31,3 +24,11 @@ Then visit `http://localhost:8080` in your browser.
 2. Adjust tile size and gap with the sliders.
 3. Click **Regenerate** to update the mosaic (or use live updates once wired).
 4. Click **Download PNG** to save the result.
+
+## Start Tests
+
+```bash
+npx serve .
+cd e2e
+npx playwrigh test
+```
