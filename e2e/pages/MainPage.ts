@@ -11,7 +11,7 @@ export class MainPage extends BasePage {
         this.fileInput = page.locator('#file-input');
     }
 
-    async uploadImage(filePath: string): Promise<void> {
+    async uploadImage(filePath: string){
         await this.fileInput.setInputFiles(filePath);
     }
 }
